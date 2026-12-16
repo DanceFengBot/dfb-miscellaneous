@@ -25002,5 +25002,13 @@
     {
         "MusicID": 23984,
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/1126623_1797249831356_1.jpg"
+    },
+    {
+        "MusicID": 24000,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6970358_1797397793739_1.jpg"
+    },
+    {
+        "MusicID": 24004,
+        "PicPath": "https://asset-music.oss-cn-shanghai.aliyuncs.com/dancecube/326821_1770829694482.jpg?x-oss-process=image/resize,w_200"
     }
 ]
