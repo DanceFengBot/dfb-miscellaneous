@@ -25036,6 +25036,10 @@
         "PicPath": "https://asset-music.oss-cn-shanghai.aliyuncs.com/dancecube/326821_1770829694482.jpg?x-oss-process=image/resize,w_200"
     },
     {
+        "MusicID": 24006,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6608581_1797390014112_1.jpg"
+    },
+    {
         "MusicID": 24015,
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/829686_1797586438121_1.jpg"
     }
