@@ -25070,5 +25070,17 @@
     {
         "MusicID": 24036,
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6608581_1797992797901_1.jpg"
+    },
+    {
+        "MusicID": 24047,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6970358_1798164344681_1.jpg"
+    },
+    {
+        "MusicID": 24050,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/4742305_1798182353953_1.jpg"
+    },
+    {
+        "MusicID": 24052,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/461652_1798185486131_1.jpg"
     }
 ]
