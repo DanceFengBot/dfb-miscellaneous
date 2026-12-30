@@ -25114,5 +25114,13 @@
     {
         "MusicID": 24059,
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/456554_1798522606074_1.jpg"
+    },
+    {
+        "MusicID": 24060,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6608581_1798545260624_1.jpg"
+    },
+    {
+        "MusicID": 24061,
+        "PicPath": "https://asset-music.oss-cn-shanghai.aliyuncs.com/dancecube/502_Lockdown_preview.jpg"
     }
 ]
