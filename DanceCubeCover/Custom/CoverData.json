@@ -25068,6 +25068,10 @@
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/829686_1797586438121_1.jpg"
     },
     {
+        "MusicID": 24017,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/940654_1797743220184_1.jpg"
+    },
+    {
         "MusicID": 24024,
         "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/5691230_1797893156518_1.jpg"
     },
@@ -25122,5 +25126,25 @@
     {
         "MusicID": 24061,
         "PicPath": "https://asset-music.oss-cn-shanghai.aliyuncs.com/dancecube/502_Lockdown_preview.jpg"
+    },
+    {
+        "MusicID": 24067,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/6608581_1798634558758_1.jpg"
+    },
+    {
+        "MusicID": 24073,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/5691230_1798662467471_1.jpg"
+    },
+    {
+        "MusicID": 24074,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/5691230_1798662519817_1.jpg"
+    },
+    {
+        "MusicID": 24075,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/736505_1798688537017_1.jpg"
+    },
+    {
+        "MusicID": 24079,
+        "PicPath": "https://dance-user-file.oss-cn-shanghai.aliyuncs.com/music/7315367_1798696408326_1.jpg"
     }
 ]
